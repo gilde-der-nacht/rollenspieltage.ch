@@ -6,8 +6,8 @@
       "_web.h1g_fctc.js"
     ]
   },
-  "_Input.DLOd_juZ.js": {
-    "file": "_astro/Input.DLOd_juZ.js",
+  "_Input.DOxlNY1H.js": {
+    "file": "_astro/Input.DOxlNY1H.js",
     "name": "Input",
     "imports": [
       "_web.h1g_fctc.js",
@@ -22,25 +22,25 @@
       "_Input.D36J8tDC.js"
     ]
   },
-  "_program.DOCxlVtR.js": {
-    "file": "_astro/program.DOCxlVtR.js",
+  "_program.CzYy93O-.js": {
+    "file": "_astro/program.CzYy93O-.js",
     "name": "program",
     "imports": [
-      "_utils.CluVQraE.js",
+      "_utils.B5Mh5d8v.js",
       "_web.h1g_fctc.js",
-      "_reactivity.jDxXs5o2.js"
+      "_reactivity.DKc04uz7.js"
     ]
   },
-  "_reactivity.jDxXs5o2.js": {
-    "file": "_astro/reactivity.jDxXs5o2.js",
+  "_reactivity.DKc04uz7.js": {
+    "file": "_astro/reactivity.DKc04uz7.js",
     "name": "reactivity",
     "imports": [
-      "_utils.CluVQraE.js",
+      "_utils.B5Mh5d8v.js",
       "_web.h1g_fctc.js"
     ]
   },
-  "_utils.CluVQraE.js": {
-    "file": "_astro/utils.CluVQraE.js",
+  "_utils.B5Mh5d8v.js": {
+    "file": "_astro/utils.B5Mh5d8v.js",
     "name": "utils",
     "imports": [
       "_web.h1g_fctc.js"
@@ -51,13 +51,13 @@
     "name": "web"
   },
   "common/components/ContactFormImpl.tsx": {
-    "file": "_astro/ContactFormImpl.CqlBycHF.js",
+    "file": "_astro/ContactFormImpl.B7eoX2Pr.js",
     "name": "ContactFormImpl",
     "src": "common/components/ContactFormImpl.tsx",
     "isEntry": true,
     "imports": [
       "_web.h1g_fctc.js",
-      "_utils.CluVQraE.js",
+      "_utils.B5Mh5d8v.js",
       "_Input.D36J8tDC.js",
       "_Textarea.B1dabQ8R.js"
     ]
@@ -84,44 +84,44 @@
     ]
   },
   "rollenspieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx": {
-    "file": "_astro/MyRegistrationPage.BuKX9TUN.js",
+    "file": "_astro/MyRegistrationPage.DyogGnWB.js",
     "name": "MyRegistrationPage",
     "src": "rollenspieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx",
     "isEntry": true,
     "imports": [
       "_web.h1g_fctc.js",
-      "_utils.CluVQraE.js",
-      "_program.DOCxlVtR.js",
-      "_reactivity.jDxXs5o2.js",
+      "_utils.B5Mh5d8v.js",
+      "_program.CzYy93O-.js",
+      "_reactivity.DKc04uz7.js",
       "_Input.D36J8tDC.js",
       "_Textarea.B1dabQ8R.js",
-      "_Input.DLOd_juZ.js"
+      "_Input.DOxlNY1H.js"
     ],
     "css": [
       "_astro/MyRegistrationPage.qJCp3l-F.css"
     ]
   },
   "rollenspieltage.ch/components/anmeldung/pages/resend.tsx": {
-    "file": "_astro/resend.Dv226E_T.js",
+    "file": "_astro/resend.BjgBb4Jw.js",
     "name": "resend",
     "src": "rollenspieltage.ch/components/anmeldung/pages/resend.tsx",
     "isEntry": true,
     "imports": [
       "_web.h1g_fctc.js",
-      "_utils.CluVQraE.js",
-      "_Input.DLOd_juZ.js",
-      "_reactivity.jDxXs5o2.js"
+      "_utils.B5Mh5d8v.js",
+      "_Input.DOxlNY1H.js",
+      "_reactivity.DKc04uz7.js"
     ]
   },
   "rollenspieltage.ch/components/program/PublicProgram.tsx": {
-    "file": "_astro/PublicProgram.nV6lsFXf.js",
+    "file": "_astro/PublicProgram.CavsKRQC.js",
     "name": "PublicProgram",
     "src": "rollenspieltage.ch/components/program/PublicProgram.tsx",
     "isEntry": true,
     "imports": [
       "_web.h1g_fctc.js",
-      "_utils.CluVQraE.js",
-      "_program.DOCxlVtR.js"
+      "_utils.B5Mh5d8v.js",
+      "_program.CzYy93O-.js"
     ]
   }
 }
